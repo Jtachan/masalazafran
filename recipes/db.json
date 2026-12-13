@@ -245,6 +245,13 @@
       "annotation": ""
    },
    {
+      "recipe": "Sangria",
+      "section": "drinks",
+      "nationality": "",
+      "image": "",
+      "annotation": ""
+   },
+   {
       "recipe": "Saute Mushrooms",
       "section": "sides",
       "nationality": "French",
@@ -256,6 +263,13 @@
       "section": "doughs",
       "nationality": "global",
       "image": "sourdough.jpg",
+      "annotation": ""
+   },
+   {
+      "recipe": "Spanish Chocolate",
+      "section": "drinks",
+      "nationality": "",
+      "image": "",
       "annotation": ""
    },
    {

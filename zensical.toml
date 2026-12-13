@@ -37,6 +37,8 @@ Drinks = [
     "drinks/index.md",
     "drinks/cold_brew.md",
     "drinks/ginger_shot.md",
+    "drinks/sangria.md",
+    "drinks/spanish_chocolate.md",
 ]
 
 [[project.nav]]
