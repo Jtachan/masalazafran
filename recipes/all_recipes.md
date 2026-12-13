@@ -4,7 +4,7 @@ title: Recipe Index
 
 # All Recipes
 
-Total recipes: 40
+Total recipes: 42
 
 |Recipe|Origin|Section|
 |:---|:---|:---|
@@ -43,10 +43,10 @@ Total recipes: 40
 |[Potato Au Gratin](sides/potato_au_gratin.md)|French :flag_fr:|sides|
 |[Quiche](sides/quiche.md)|French :flag_fr:|sides|
 |[Salsa Brava](sauces/salsa_brava.md)|Spanish :flag_es:|sauces|
-|[Sangria](drinks/sangria.md)|--|drinks|
+|[Sangria](drinks/sangria.md)|Spanish :flag_es:|drinks|
 |[Saute Mushrooms](sides/saute_mushrooms.md)|French :flag_fr:|sides|
 |[Sourdough](doughs/sourdough.md)|--|doughs|
-|[Spanish Chocolate](drinks/spanish_chocolate.md)|--|drinks|
+|[Spanish Chocolate](drinks/spanish_chocolate.md)|Spanish :flag_es:|drinks|
 |[Tiramisu](sweets/tiramisu.md)|Italian :flag_it:|sweets|
 |[Tzatziki](sauces/tzatziki.md)|Greek :flag_gr:|sauces|
 |[Whisky-Steak](meat/whisky-steak.md)|Spanish :flag_es:|meat|

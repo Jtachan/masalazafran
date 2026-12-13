@@ -14,8 +14,8 @@ Go to the [recipes index](all_recipes.md).
 
 ## Cooking Suggestions
 
-Here are 5 random recipes among all of them.
-You can click the "new suggestions" button to get 5 new suggestions.
+Here are 6 random recipes among all of them.
+You can click the "new suggestions" button to get 6 new suggestions.
 
 <div class="item-suggestions"></div>
 <script src="_js/item-suggestions.js"></script>
