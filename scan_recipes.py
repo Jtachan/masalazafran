@@ -9,8 +9,8 @@ import json
 import pprint
 from pathlib import Path
 
-import toml_rs
 import frontmatter
+import toml_rs
 
 from country_flags import WORLD_MD_FLAGS_MAP
 
@@ -56,7 +56,7 @@ def update_navigation(nav: dict):
     )
 
 
-def update_recipe_db() -> dict:
+def update_recipe_db() -> list[dict]:
     """Scan all recipe Markdown files and updates the database file `recipes/db.json`.
 
     Returns
@@ -82,7 +82,9 @@ def update_recipe_db() -> dict:
             continue
         metadata = frontmatter.load(file)
         nationality = next((t for t in metadata["tags"] if t in WORLD_MD_FLAGS_MAP), "")
-        recipes_db.append(Entry(recipe=name, section=section, nationality=nationality).to_dict())
+        recipes_db.append(
+            Entry(recipe=name, section=section, nationality=nationality).to_dict()
+        )
 
     recipes_db.sort(key=lambda r: r["recipe"])
 
@@ -99,7 +101,7 @@ def update_recipe_db() -> dict:
     return recipes_db
 
 
-def create_md_index_table(recipes_db: dict, section: str = "") -> str:
+def create_md_index_table(recipes_db: list[dict], section: str = "") -> str:
     """Creates an index table in Markdown (containing the links)."""
     headers = ["Recipe", "Origin", "Section"] if section == "" else ["Recipe", "Origin"]
 
@@ -132,7 +134,7 @@ def create_md_index_table(recipes_db: dict, section: str = "") -> str:
     return md_table
 
 
-def update_index_md_files(recipes_db: dict):
+def update_index_md_files(recipes_db: list[dict]):
     """Iterates over all the folders and updates the indexes for the recipes."""
     section_titles = {
         "doughs": "Doughs: Bread & Pasta",
