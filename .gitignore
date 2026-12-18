@@ -1,4 +1,5 @@
-.cache
+.*cache
 .venv
+.zed
 site
 __pycache__
